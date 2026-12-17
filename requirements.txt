@@ -1,0 +1,7 @@
+# Groq is reached through AutoGen's OpenAI-compatible client, so no extra package is needed.
+# Python 3.12 is recommended (autogen 0.6.1 pulls in numpy 1.26.x).
+streamlit
+chess==1.11.1
+autogen==0.6.1
+cairosvg
+pillow
